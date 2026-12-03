@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C372%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C374%20hrs%2026%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20mins-blue?style=flat)
 
@@ -59,21 +59,21 @@ Sunday                   41 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    19 hrs 30 mins      █████████████████████░░░░   83.73 % 
-Markdown                 2 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
-C#                       53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
-Binary                   9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
-JSON                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Other                    15 hrs 35 mins      ██████████████████░░░░░░░   71.13 % 
+Markdown                 3 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
+C#                       2 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+Binary                   12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+JSON                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
 
 🔥 Editors: 
-WorkBuddyAI              12 hrs 46 mins      ██████████████░░░░░░░░░░░   54.86 % 
-MicrosoftExcel           5 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   25.68 % 
-Obsidian                 2 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
-Visual Studio            1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
-Fork                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
+WorkBuddyAI              8 hrs 27 mins       ██████████░░░░░░░░░░░░░░░   38.60 % 
+MicrosoftExcel           5 hrs               ██████░░░░░░░░░░░░░░░░░░░   22.88 % 
+Obsidian                 3 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
+Visual Studio            2 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
+Fork                     2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
 
 💻 Operating System: 
-Windows                  23 hrs 17 mins      █████████████████████████   100.00 % 
+Windows                  21 hrs 54 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -99,5 +99,5 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Latisha19/Latisha19/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 19:08:42 UTC
+ Last Updated on 03/12/2026 22:49:51 UTC
 <!--END_SECTION:waka-->
