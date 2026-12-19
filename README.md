@@ -16,13 +16,13 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C394%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C396%20hrs%2039%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 846.1 kB Used in GitHub's Storage 
+> 📦 890.2 kB Used in GitHub's Storage 
  > 
 > 🏆 31 Contributions in the Year 2026
  > 
@@ -59,21 +59,21 @@ Sunday                   41 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    6 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   34.23 % 
-Markdown                 4 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
-C#                       4 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   23.44 % 
-Binary                   2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
-ASP.NET                  42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
+Other                    8 hrs 5 mins        █████████░░░░░░░░░░░░░░░░   37.94 % 
+C#                       4 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   23.41 % 
+Markdown                 4 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
+Binary                   2 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
+ASP.NET                  42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
 
 🔥 Editors: 
-Visual Studio            7 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   41.38 % 
-Obsidian                 4 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   24.66 % 
-Fork                     4 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   23.66 % 
-MySQLWorkbench           48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
-MicrosoftExcel           47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Visual Studio            8 hrs 45 mins       ██████████░░░░░░░░░░░░░░░   41.11 % 
+Fork                     6 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   29.24 % 
+Obsidian                 4 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   22.34 % 
+MySQLWorkbench           49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
+MicrosoftExcel           25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
 
 💻 Operating System: 
-Windows                  18 hrs 29 mins      █████████████████████████   100.00 % 
+Windows                  21 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -99,5 +99,5 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Latisha19/Latisha19/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 03:11:35 UTC
+ Last Updated on 19/12/2026 03:04:48 UTC
 <!--END_SECTION:waka-->
