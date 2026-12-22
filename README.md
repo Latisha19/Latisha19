@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C396%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C398%20hrs%2012%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20mins-blue?style=flat)
 
@@ -59,21 +59,21 @@ Sunday                   41 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    8 hrs 5 mins        █████████░░░░░░░░░░░░░░░░   37.94 % 
-C#                       4 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   23.41 % 
-Markdown                 4 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
-Binary                   2 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-ASP.NET                  42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
+Other                    8 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   40.49 % 
+C#                       4 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   22.78 % 
+Markdown                 4 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.54 % 
+Binary                   2 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
+ASP.NET                  42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
 
 🔥 Editors: 
-Visual Studio            8 hrs 45 mins       ██████████░░░░░░░░░░░░░░░   41.11 % 
-Fork                     6 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   29.24 % 
-Obsidian                 4 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   22.34 % 
-MySQLWorkbench           49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
-MicrosoftExcel           25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
+Visual Studio            9 hrs 13 mins       ███████████░░░░░░░░░░░░░░   44.79 % 
+Fork                     6 hrs 10 mins       ████████░░░░░░░░░░░░░░░░░   30.02 % 
+Obsidian                 4 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
+MySQLWorkbench           49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
+LINQPad8(X64)            16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
 
 💻 Operating System: 
-Windows                  21 hrs 19 mins      █████████████████████████   100.00 % 
+Windows                  20 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -99,5 +99,5 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Latisha19/Latisha19/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 03:07:05 UTC
+ Last Updated on 22/12/2026 04:52:31 UTC
 <!--END_SECTION:waka-->
