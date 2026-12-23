@@ -59,21 +59,21 @@ Sunday                   41 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    8 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   40.49 % 
-C#                       4 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   22.78 % 
-Markdown                 4 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.54 % 
-Binary                   2 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
-ASP.NET                  42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
+Other                    7 hrs 18 mins       ███████████░░░░░░░░░░░░░░   42.06 % 
+Markdown                 4 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   23.32 % 
+C#                       3 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
+Binary                   2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
+ASP.NET                  21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 🔥 Editors: 
-Visual Studio            9 hrs 13 mins       ███████████░░░░░░░░░░░░░░   44.79 % 
-Fork                     6 hrs 10 mins       ████████░░░░░░░░░░░░░░░░░   30.02 % 
-Obsidian                 4 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
-MySQLWorkbench           49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
-LINQPad8(X64)            16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+Visual Studio            7 hrs 11 mins       ██████████░░░░░░░░░░░░░░░   41.38 % 
+Fork                     5 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   30.42 % 
+Obsidian                 3 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   22.51 % 
+MySQLWorkbench           41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
+LINQPad8(X64)            17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
 
 💻 Operating System: 
-Windows                  20 hrs 35 mins      █████████████████████████   100.00 % 
+Windows                  17 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -99,5 +99,5 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Latisha19/Latisha19/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 04:52:31 UTC
+ Last Updated on 23/12/2026 04:02:59 UTC
 <!--END_SECTION:waka-->
