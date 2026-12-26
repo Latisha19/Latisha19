@@ -59,20 +59,20 @@ Sunday                   41 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    7 hrs 51 mins       ████████████████░░░░░░░░░   63.89 % 
-C#                       2 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   18.48 % 
-Markdown                 1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
-Binary                   41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
+Other                    5 hrs 8 mins        ████████████████░░░░░░░░░   65.67 % 
+C#                       1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.81 % 
+Markdown                 49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
+Binary                   28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
 
 🔥 Editors: 
-Fork                     5 hrs 47 mins       ████████████░░░░░░░░░░░░░   47.10 % 
-Visual Studio            4 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   36.34 % 
-Obsidian                 1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
-MySQLWorkbench           21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
-MicrosoftExcel           12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+Fork                     3 hrs 20 mins       ███████████░░░░░░░░░░░░░░   42.63 % 
+Visual Studio            3 hrs 8 mins        ██████████░░░░░░░░░░░░░░░   40.02 % 
+Obsidian                 49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
+MySQLWorkbench           20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+MicrosoftExcel           12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
 
 💻 Operating System: 
-Windows                  12 hrs 17 mins      █████████████████████████   100.00 % 
+Windows                  7 hrs 50 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -98,5 +98,5 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Latisha19/Latisha19/main/assets/bar_graph.png)
 
 
- Last Updated on 25/12/2026 03:53:55 UTC
+ Last Updated on 26/12/2026 03:51:39 UTC
 <!--END_SECTION:waka-->
